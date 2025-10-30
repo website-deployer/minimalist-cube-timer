@@ -97,7 +97,7 @@
     let holdTimeout = null;
     let isHoldingSpace = false;
     let holdStartTime = 0;
-    const HOLD_DURATION = 2000; // milliseconds to hold space before ready (2 seconds)
+    const HOLD_DURATION = 1250; // milliseconds to hold space before ready (2 seconds)
     
     /* ============ DOM ELEMENTS ============ */
     const timerEl = document.getElementById('timer');
